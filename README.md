@@ -1,5 +1,7 @@
 # Remote, Camera, Action, and Traffic Control Prototype
 
+Built with Claude Code.
+
 A Space Engineers 2 prototype plugin with four new small blocks (0.25 m, 1x1x1): look through cameras, fly ships by
 remote control, set things off by radio, and have ships docked for you.
 
