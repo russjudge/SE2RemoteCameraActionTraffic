@@ -1,0 +1,12 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "VRage:Keen.VRage.Multiplayer.Data.PrefabBindingDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a401",
+    "ServerComposite": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a404",
+    "ClientPrefab": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a403"
+  }
+}

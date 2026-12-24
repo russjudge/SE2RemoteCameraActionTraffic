@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a409",
+    "Name": "Traffic Control",
+    "Description": "Brings ships in to dock. When an Action Relay on a ship with a Remote Control block signals on its channel, it flies that ship to the nearest free connector here and docks it. Both sides need a working antenna.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7b450",
+        "Value": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a40a"
+      }
+    ]
+  }
+}

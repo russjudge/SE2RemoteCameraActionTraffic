@@ -1,0 +1,27 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a106",
+    "UIData": {
+      "Name": "Camera",
+      "Icon": "{G}6e2b9d41-7c35-4a8f-9d02-51b8e3f7a113"
+    },
+    "MountPointGeneratorSettings": {
+      "Directions": "Forward, Left, Right, Up, Down"
+    },
+    "Density": "3dca2cf9-e9b5-4df4-99ed-f7d12f2fce7b",
+    "Recipe": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a108",
+    "RecipeEfficiency": "30e09afc-4437-49fe-aff5-54553d05d3c4",
+    "BlockKind": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a109",
+    "PCU": 25,
+    "ConsumedResource": {
+      "Type": "bcded093-f5c0-4997-af3a-a6fbd853ad66",
+      "Amount": 0.05
+    }
+  }
+}

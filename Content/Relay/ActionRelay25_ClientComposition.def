@@ -1,0 +1,66 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a305",
+    "TagSlots": {
+      "$DeltaEncoded": true,
+      "RemovedKeys": [
+        "IBlockPhysicsColliderProvider",
+        "PhysicsColliderProvider",
+        "IMountPointModifier",
+        "IIntegrityModifier",
+        "BreakableBlockComponent"
+      ],
+      "ModifiedKeys": [
+        {
+          "$Key": "IBoundsProvider",
+          "$Value": "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727"
+        }
+      ]
+    },
+    "Components": {
+      "$DeltaEncoded": true,
+      "Keys": [
+        "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+        "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+        "a1687822-b4c2-4bcb-961e-3e44fae3221d",
+        "d358358e-30b3-484a-b8b8-2e5568c7298b",
+        "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+        "72e2ef60-d699-48a2-9959-4e246eecdacc",
+        "24f8dfe2-6b3f-4764-a9db-6e4383dcae5d",
+        "30a7eb7b-1873-479a-b7d8-fe5db6a0567e"
+      ],
+      "Changed": [
+        {
+          "Kind": "Update",
+          "Index": 3,
+          "Value": {
+            "Definition": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a307"
+          }
+        },
+        {
+          "Kind": "Update",
+          "Index": 4,
+          "Value": {
+            "Definition": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a306"
+          }
+        },
+        {
+          "Kind": "Update",
+          "Index": 5,
+          "Value": {
+            "Definition": "ea688c5e-3d20-4a08-a688-0d726a3554e4"
+          }
+        }
+      ],
+      "Removed": [
+        "bc5652a0-1296-4040-adc3-a2b9c35d5afc"
+      ]
+    }
+  }
+}

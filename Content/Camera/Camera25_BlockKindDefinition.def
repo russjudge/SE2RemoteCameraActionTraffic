@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a109",
+    "Name": "Camera",
+    "Description": "Shows what it sees on your screen. Put it on a cockpit's toolbar and choose \"View through camera\"; Escape goes back to the cockpit view. You keep flying the ship while you look.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7b150",
+        "Value": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a10a"
+      }
+    ]
+  }
+}

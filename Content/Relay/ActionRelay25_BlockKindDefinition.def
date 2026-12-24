@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a309",
+    "Name": "Action Relay",
+    "Description": "Sends and hears signals on one of 256 radio channels. When it hears its channel it runs the actions you gave it. Reaches relays on the same ship, and on others when both ships have a working antenna in range.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7b350",
+        "Value": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a30a"
+      }
+    ]
+  }
+}

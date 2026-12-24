@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7a30a",
+    "Name": "Action Relay",
+    "Order": 22,
+    "Subcategories": [
+      {
+        "Key": "6e2b9d41-7c35-4a8f-9d02-51b8e3f7b351",
+        "Value": "2b1fbba1-2cf7-46b4-b1fa-4270eee6be44"
+      }
+    ],
+    "BlockKinds": []
+  }
+}
